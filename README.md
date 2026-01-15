@@ -26,7 +26,7 @@ Guard Bot, Discord sunucunuzu spam, raid, yetkisiz kanal/rol değişiklikleri, i
 ### Adımlar
 
 1.  **Dosyayı indirin:**
-        ```bash
+    ```bash
     git clone https://github.com/S-pectral/Discord.js-v14-GuardBot
     ```
 
